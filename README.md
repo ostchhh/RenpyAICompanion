@@ -20,6 +20,14 @@
 
 ---
 
+## 界面预览
+
+<p align="center">
+  <img src="docs/images/preview_zh.jpg" alt="Ren'Py AI 伴读助手 界面预览" width="720">
+</p>
+
+---
+
 ## 为什么做这个工具？
 
 玩外文 Ren'Py 游戏（啃生肉）时，经常会遇到这种场景：
@@ -106,6 +114,7 @@
 ├── app/                              # PySide6 桌面端主程序源码
 ├── renpy_patch/                      # Ren'Py 台词读取钩子脚本 (ai_companion_hook_v0.1.0.rpy)
 ├── scripts/                          # 环境检测/打包脚本，以及发布合规检查 release_guard.py
+├── docs/                             # README 界面示例截图
 ├── .github/workflows/                # GitHub Actions 自动构建 Release 工作流
 ├── data/                             # 运行时本地数据（API 配置、世界书、聊天记录、图片附件；不入库）
 ├── LICENSE                           # MIT 开源协议

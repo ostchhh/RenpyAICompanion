@@ -20,6 +20,14 @@ Designed primarily to make playing untranslated / raw Ren'Py games much easier�
 
 ---
 
+## Preview
+
+<p align="center">
+  <img src="docs/images/preview_en.jpg" alt="Ren'Py AI Companion Preview" width="720">
+</p>
+
+---
+
 ## Why This Tool?
 
 When reading a foreign-language Ren'Py visual novel, it's common to pause and wonder:
@@ -108,6 +116,7 @@ The tool does not stay attached to the game process and writes no registry keys.
 ├── app/                              # PySide6 desktop app source code
 ├── renpy_patch/                      # Ren'Py text-capture hook script (ai_companion_hook_v0.1.0.rpy)
 ├── scripts/                          # Setup/packaging scripts plus release_guard.py (licence gate)
+├── docs/                             # Screenshots for README
 ├── .github/workflows/                # GitHub Actions release build workflow
 ├── data/                             # Runtime data (config, worldbooks, chat logs, attachments; not committed)
 ├── LICENSE                           # MIT License
