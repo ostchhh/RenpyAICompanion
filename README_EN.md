@@ -58,7 +58,7 @@ This companion pairs **automatic local Ren'Py text capture** with a **customizab
 2. **Offline Single-Player Ren'Py Text Companion Only (No DLL Injection)**: This software is strictly an AI reading & discussion companion for offline **Ren'Py** visual novels. The [`.rpy`](renpy_patch/ai_companion_hook_v0.1.0.rpy) file is a plain-text Ren'Py script that reads displayed dialogue and `_history_list` via Ren'Py's built-in callbacks and forwards them over local loopback (`127.0.0.1:18765`). **It performs zero DLL injection or process memory tampering, is intended solely for single-player visual novel reading/language study, and must not be used with any online multiplayer or anti-cheat-protected games.**
 3. **No Cracking, Cheating, or Tampering**: It does **not** modify the game's original asset files, alter gameplay logic or saves, bypass DRM/paywalls, or collect/upload any data anywhere other than the AI API endpoints you explicitly configure. Deleting chats or image messages also automatically deletes unused local attachment files.  
    To be precise: installing the patch **adds** a hook script (`.rpy`) to the game's `game/` folder, and the first run generates a matching `.rpyc` plus `ai_hook_status.txt`. Nothing pre-existing is rewritten; see "Uninstall / Restore the Game" below.
-4. **Compliance & Privacy**: Intended solely for personal language learning, reading comprehension, and story discussion. Please respect the terms/copyright of your games and your AI API providers. API keys you enter are stored locally in `data/config.json`—never share your `data/` folder with others.
+4. **Compliance & Privacy**: Intended solely for personal language learning, reading comprehension, and story discussion. Please respect the terms/copyright of your games and your AI API providers. API keys you enter are stored locally in `data/config.json`—never share your `data/` folder with others (use `https://` for remote endpoints and `http://` only for local loopback).
 
 ---
 
@@ -112,7 +112,6 @@ The tool does not stay attached to the game process and writes no registry keys.
 ├── data/                             # Runtime data (config, worldbooks, chat logs, attachments; not committed)
 ├── LICENSE                           # MIT License
 ├── THIRD_PARTY_LICENSES.txt          # Third-party notices + full LGPL/GPL/MPL/BSD/PSF/Apache texts
-├── SECURITY.md                       # Security policy & threat boundary
 ├── CHANGELOG.md                      # Release changelog
 ├── requirements.txt                  # Python dependencies
 ├── .gitignore                        # Excludes data/, .venv/, build/, and dist/
