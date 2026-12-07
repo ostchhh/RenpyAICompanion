@@ -14,7 +14,7 @@
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![PySide6](https://img.shields.io/badge/UI-PySide6-41CD52?logo=qt&logoColor=white)](https://doc.qt.io/qtforpython-6/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Vibe Coded](https://img.shields.io/badge/Built%20with-Google%20Antigravity%20%7C%20Gemini%204%20Hydrogen-4285F4)](https://deepmind.google/)
+[![Vibe Coded](https://img.shields.io/badge/Built%20with-Google%20Antigravity%20%7C%20DeepSeek%20Harness-4285F4)](https://deepmind.google/)
 
 </div>
 
@@ -54,7 +54,7 @@
 
 ## 声明与边界说明
 
-1. **开发方式说明**：本项目全部功能与代码均由作者使用 **Google Antigravity（Gemini 4 Hydrogen）** 通过 **Vibecoding** 协作完成。
+1. **开发方式说明**：本项目核心功能与代码主要由作者使用 **Google Antigravity（Gemini 4 Hydrogen）** 通过 **Vibecoding** 协作完成，并结合 **DeepSeek Harness** 进行了代码审查、打包合规强化与细节完善。
 2. **仅限于单机 Ren'Py 台词读取（无 DLL 内存注入）**：本工具本质上只是一个「和 AI 讨论 Ren'Py 视觉小说剧情的辅助对话工具」。游戏内放置的 [`.rpy`](renpy_patch/ai_companion_hook_v0.1.0.rpy) 是纯文本 Ren'Py 脚本，仅调用引擎自带台词与历史接口读取当前显示的文字内容，并通过本地回环端口（默认 `127.0.0.1:18765`）转发给本机伴读软件。**程序不包含任何 DLL 注入或进程内存读写机制，仅限单机 Ren'Py 视觉小说个人学习交流使用，严禁用于任何联网游戏或带反作弊机制的游戏。**
 3. **不含破解或篡改行为**：软件**不会改动游戏原有的资源文件**、**不会**干扰游戏数值/存档/剧情解锁、**不会**绕过任何加密或付费校验，也**不会**向除你自行填写的 AI API 之外的任何第三方上传数据；删除聊天记录或图片消息时，对应的本地附件图片也会自动清理。  
    需要说明的是：安装补丁时会在游戏 `game/` 目录**新增**一个钩子脚本（`.rpy`），游戏首次运行后还会生成同名的 `.rpyc` 和 `ai_hook_status.txt`，这属于新增文件而非改写原有资源，卸载方式见下方「卸载 / 还原游戏」。

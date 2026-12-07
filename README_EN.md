@@ -14,7 +14,7 @@ Designed primarily to make playing untranslated / raw Ren'Py games much easierâ€
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![PySide6](https://img.shields.io/badge/UI-PySide6-41CD52?logo=qt&logoColor=white)](https://doc.qt.io/qtforpython-6/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Vibe Coded](https://img.shields.io/badge/Built%20with-Google%20Antigravity%20%7C%20Gemini%204%20Hydrogen-4285F4)](https://deepmind.google/)
+[![Vibe Coded](https://img.shields.io/badge/Built%20with-Google%20Antigravity%20%7C%20DeepSeek%20Harness-4285F4)](https://deepmind.google/)
 
 </div>
 
@@ -54,7 +54,7 @@ This companion pairs **automatic local Ren'Py text capture** with a **customizab
 
 ## Disclaimer & Scope
 
-1. **Built via Vibecoding**: This entire project was vibecoded using **Google Antigravity (Gemini 4 Hydrogen)**.
+1. **Built via Vibecoding**: The core features and codebase were developed with **Google Antigravity (Gemini 4 Hydrogen)** via **Vibecoding**, and further audited, refined, and compliance-hardened using **DeepSeek Harness**.
 2. **Offline Single-Player Ren'Py Text Companion Only (No DLL Injection)**: This software is strictly an AI reading & discussion companion for offline **Ren'Py** visual novels. The [`.rpy`](renpy_patch/ai_companion_hook_v0.1.0.rpy) file is a plain-text Ren'Py script that reads displayed dialogue and `_history_list` via Ren'Py's built-in callbacks and forwards them over local loopback (`127.0.0.1:18765`). **It performs zero DLL injection or process memory tampering, is intended solely for single-player visual novel reading/language study, and must not be used with any online multiplayer or anti-cheat-protected games.**
 3. **No Cracking, Cheating, or Tampering**: It does **not** modify the game's original asset files, alter gameplay logic or saves, bypass DRM/paywalls, or collect/upload any data anywhere other than the AI API endpoints you explicitly configure. Deleting chats or image messages also automatically deletes unused local attachment files.  
    To be precise: installing the patch **adds** a hook script (`.rpy`) to the game's `game/` folder, and the first run generates a matching `.rpyc` plus `ai_hook_status.txt`. Nothing pre-existing is rewritten; see "Uninstall / Restore the Game" below.
