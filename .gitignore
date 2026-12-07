@@ -1,0 +1,36 @@
+# Python & Virtual Environment
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging / Build / Caches
+_artifacts/
+build/
+dist/
+*.spec
+*.zip
+
+# Local User Data (API keys, chats, screenshots, worldbooks)
+data/
+
+# Secrets — never commit real credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+secrets.json
+
+# Local logs / caches
+*.log
+.pytest_cache/
+.ruff_cache/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

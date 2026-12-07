@@ -1,0 +1,32 @@
+# Normalise line endings so the repo behaves the same on Windows and elsewhere.
+* text=auto eol=lf
+
+# Windows launchers must keep CRLF or cmd.exe mis-parses them.
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+*.ps1   text eol=crlf
+
+# Ren'Py / Python / docs stay LF.
+*.py    text eol=lf
+*.rpy   text eol=lf
+*.md    text eol=lf
+*.txt   text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+*.json  text eol=lf
+
+# Never diff or convert binaries.
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.webp  binary
+*.gif   binary
+*.ico   binary
+*.exe   binary
+*.dll   binary
+*.pyd   binary
+*.zip   binary
+
+# Keep the license file readable in language statistics instead of being
+# counted as code.
+THIRD_PARTY_LICENSES.txt linguist-documentation
